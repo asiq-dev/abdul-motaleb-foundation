@@ -45,6 +45,7 @@ Open http://localhost:8000. Add `?lang=en` for English.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Choose branch **main** and folder **/ (root)**, then **Save**.
 4. Wait a minute or two. The address appears at the top of the same page.
+5. If the address shows a 404 and the **Actions** tab is empty, push any small change to `main` to start the first build.
 
 Each push to `main` updates the site. All paths are relative, so the site also works on a custom domain.
 If the address changes, update the `canonical` and `og:` links in `index.html`.
